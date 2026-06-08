@@ -1,0 +1,93 @@
+=====================================================
+  🍎 FreshBazaar - HOW TO RUN (Step by Step)
+=====================================================
+
+REQUIREMENTS:
+  Install Node.js from https://nodejs.org (LTS version)
+  Install MongoDB from https://mongodb.com/try/download/community
+
+=====================================================
+ TERMINAL 1 — Run Backend (API Server)
+=====================================================
+
+  cd backend
+  npm install
+  node server.js
+
+  ✅ You will see:
+     🚀 FreshBazaar Server running on port 5000
+     ✅ MongoDB Connected
+     🍎 Seeded 16 fruit products
+
+=====================================================
+ TERMINAL 2 — Run Frontend (Website)
+=====================================================
+
+  cd frontend
+  npm install
+  npm run dev
+
+  ✅ Open browser at: http://localhost:3000
+
+=====================================================
+ LOGIN DETAILS
+=====================================================
+
+  Admin Panel  →  click "👑 Admin" on website
+  Email        →  admin@freshbazaar.com
+  Password     →  Admin@123456
+
+  Demo Track   →  click "🚚 Track" → enter: FB123ABC
+
+=====================================================
+ FILE STRUCTURE
+=====================================================
+
+  FreshBazaar-v2/
+  ├── backend/
+  │   ├── server.js              ← Start this first
+  │   ├── package.json
+  │   ├── .env                   ← Config file (ready)
+  │   ├── models/
+  │   │   ├── User.js
+  │   │   ├── Product.js
+  │   │   └── Order.js
+  │   ├── routes/
+  │   │   ├── auth.js
+  │   │   ├── products.js
+  │   │   ├── orders.js
+  │   │   ├── payment.js
+  │   │   ├── whatsapp.js
+  │   │   └── admin.js
+  │   ├── middleware/
+  │   │   └── auth.js
+  │   └── controllers/
+  │       └── whatsapp.js
+  │
+  └── frontend/
+      ├── index.html
+      ├── vite.config.js
+      ├── package.json
+      └── src/
+          ├── main.jsx           ← Entry point
+          └── App.jsx            ← Full React app
+
+=====================================================
+ COMMON ERRORS
+=====================================================
+
+  ❌ "npm run dev" not working
+     → Make sure you are inside the frontend folder
+     → Run: npm install first
+
+  ❌ MongoDB connection failed
+     → Start MongoDB service on your PC
+     → Or use MongoDB Atlas free cloud
+
+  ❌ Port 5000 already in use
+     → Open backend/.env → change PORT=5001
+     → Restart backend
+
+=====================================================
+  🎉 Done! Your fruit shop is ready!
+=====================================================
